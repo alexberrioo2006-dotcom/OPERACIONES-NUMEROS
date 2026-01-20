@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Operaciones con dos números</title>
+</head>
+<body>
+    <h1>Calculadora básica con JavaScript</h1>
+
+    <button onclick="operaciones()">Hacer operaciones</button>
+
+    <script>
+        function operaciones() {
+            let numero1 = prompt("Introduce el primer número:");
+            numero1 = parseFloat(numero1); 
+
+            let numero2 = prompt("Introduce el segundo número:");
+            numero2 = parseFloat(numero2); 
+
+            let producto = numero1 * numero2;
+            let division = numero1 / numero2;
+            let resta = numero1 - numero2;
+
+            alert(
+                "Producto: " + producto + "\n" +
+                "División: " + division + "\n" +
+                "Resta: " + resta
+            );
+        }
+    </script>
+</body>
+</html>
